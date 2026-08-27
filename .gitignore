@@ -1,0 +1,11 @@
+.DS_Store
+.idea/
+__pycache__/
+*.pyc
+config.json
+logs/
+downloads/
+chunks/
+metadata/
+json_files/
+sliced_files/
